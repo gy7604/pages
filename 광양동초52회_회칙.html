@@ -340,6 +340,96 @@
       color: #b45309;
     }
 
+    /* 1번 카드: 매월 정기 회비 */
+    .fee-box-monthly {
+      position: relative;
+      background: linear-gradient(180deg, #ffffff 0%, #fffbeb 100%);
+      border: 1.5px solid #fde68a;
+      gap: 2px;
+    }
+
+    /* 2번 카드: 신규 가입비 (귀엽게) */
+    .fee-box-join {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, #fff7ed 0%, #ffedd5 100%);
+      border: 1.5px dashed #fdba74;
+      box-shadow: 0 4px 14px rgba(251, 146, 60, 0.16);
+      gap: 5px;
+    }
+
+    .fee-box-join::before,
+    .fee-box-join::after {
+      content: '';
+      position: absolute;
+      border-radius: 999px;
+      background: rgba(253, 186, 116, 0.32);
+      pointer-events: none;
+    }
+
+    .fee-box-join::before {
+      width: 46px;
+      height: 46px;
+      top: -20px;
+      right: -14px;
+    }
+
+    .fee-box-join::after {
+      width: 26px;
+      height: 26px;
+      bottom: -11px;
+      left: -8px;
+    }
+
+    .fee-badge {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      align-self: center;
+      gap: 3px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 800;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+
+    .fee-badge-monthly {
+      background: #fffbeb;
+      border: 1.5px solid #fde68a;
+      color: #b45309;
+    }
+
+    .fee-badge-join {
+      background: #ffffff;
+      border: 1.5px solid #fdba74;
+      color: #c2410c;
+      box-shadow: 0 2px 6px rgba(253, 186, 116, 0.4);
+    }
+
+    .fee-highlight {
+      position: relative;
+      display: block;
+      font-size: 14.5px;
+      line-height: 1.25;
+      color: #ea580c;
+    }
+
+    .fee-pill {
+      position: relative;
+      display: block;
+      padding: 5px 7px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.8);
+      border: 1.5px solid #fed7aa;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #9a3412;
+      line-height: 1.42;
+      word-break: keep-all;
+    }
+
     /* 계좌 복사 박스 */
     .account-box {
       background: #ffffff;
@@ -624,14 +714,15 @@
         </div>
 
         <div class="fee-grid">
-          <div class="fee-box">
-            <span class="fee-label">매월 정기 회비</span>
+          <div class="fee-box fee-box-monthly">
+            <span class="fee-badge fee-badge-monthly">💰 매월 정기 회비</span>
             <span class="fee-value highlight font-cute">월 10,000원</span>
-            <div style="font-size: 11.5px; color: #6b7280; margin-top: 4px; line-height: 1.4;">(매월 늦지 않게 내요<br />연납도 환영해요)</div>
+            <div style="font-size: 11px; color: #6b7280; margin-top: 3px; line-height: 1.4;">매월 늦지 않게 내요<br />연납도 환영해요 😊</div>
           </div>
-          <div class="fee-box">
-            <span class="fee-label">신규 가입비</span>
-            <div class="fee-value font-cute" style="font-size: 13px; font-weight: 700; color: #1f2937; line-height: 1.45; word-break: keep-all;">매년 12월에 친구들과<br />다음 년도 가입비를 정해요</div>
+          <div class="fee-box fee-box-join">
+            <span class="fee-badge fee-badge-join font-cute">🎀 신규 가입비</span>
+            <span class="fee-highlight font-cute">매년 12월 결정!</span>
+            <span class="fee-pill font-cute">친구들과 다음 년도<br />가입비를 함께 정해요 ✨</span>
           </div>
         </div>
 
